@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.Zaika" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#C2410C</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:colorBackground">#FFFBF7</item>
+        <item name="android:statusBarColor">#C2410C</item>
+    </style>
+</resources>
