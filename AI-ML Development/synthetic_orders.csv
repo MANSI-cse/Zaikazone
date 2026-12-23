@@ -1,0 +1,961 @@
+user,seq,item,hour
+0,0,Masala dosa,13
+0,1,Cold coffee,16
+0,2,Chole bhature,14
+0,3,Samosa,17
+0,4,Masala dosa,14
+0,5,Masala dosa,13
+0,6,Cold coffee,12
+0,7,Lemon tea,14
+0,8,Chole bhature,12
+0,9,Masala dosa,13
+0,10,Chole bhature,10
+0,11,Cold coffee,12
+1,0,Poha,14
+1,1,Paneer roll,13
+1,2,Poha,13
+1,3,Chole bhature,13
+1,4,Veg momos,9
+1,5,Chole bhature,12
+1,6,Chole bhature,16
+1,7,Chole bhature,9
+1,8,Poha,12
+1,9,Paneer roll,13
+1,10,Chole bhature,14
+1,11,Chole bhature,16
+2,0,Lemon tea,12
+2,1,Lemon tea,14
+2,2,Poha,13
+2,3,Lemon tea,10
+2,4,Chole bhature,13
+2,5,Lemon tea,12
+2,6,Lemon tea,12
+2,7,Lemon tea,14
+2,8,Lemon tea,13
+2,9,Lemon tea,13
+2,10,Lemon tea,10
+2,11,Lemon tea,9
+3,0,Poha,13
+3,1,Paneer roll,12
+3,2,Cold coffee,13
+3,3,Lemon tea,16
+3,4,Paneer roll,10
+3,5,Lemon tea,10
+3,6,Lemon tea,12
+3,7,Lemon tea,14
+3,8,Lemon tea,10
+3,9,Cold coffee,12
+3,10,Poha,13
+3,11,Lemon tea,16
+4,0,Poha,13
+4,1,Paneer roll,14
+4,2,Paneer roll,17
+4,3,Lemon tea,10
+4,4,Paneer roll,12
+4,5,Lemon tea,13
+4,6,Paneer roll,12
+4,7,Lemon tea,14
+4,8,Paneer roll,13
+4,9,Paneer roll,9
+4,10,Samosa,10
+4,11,Paneer roll,10
+5,0,Poha,9
+5,1,Masala dosa,13
+5,2,Poha,10
+5,3,Poha,17
+5,4,Poha,17
+5,5,Poha,13
+5,6,Masala dosa,9
+5,7,Poha,16
+5,8,Poha,12
+5,9,Paneer roll,13
+5,10,Poha,13
+5,11,Poha,13
+6,0,Chole bhature,12
+6,1,Masala dosa,10
+6,2,Cold coffee,9
+6,3,Lemon tea,9
+6,4,Cold coffee,14
+6,5,Lemon tea,12
+6,6,Lemon tea,16
+6,7,Cold coffee,9
+6,8,Cold coffee,12
+6,9,Cold coffee,13
+6,10,Cold coffee,9
+6,11,Masala dosa,13
+7,0,Chole bhature,12
+7,1,Cold coffee,13
+7,2,Cold coffee,12
+7,3,Veg momos,13
+7,4,Cold coffee,13
+7,5,Samosa,12
+7,6,Cold coffee,17
+7,7,Cold coffee,12
+7,8,Cold coffee,16
+7,9,Cold coffee,16
+7,10,Veg momos,13
+7,11,Chole bhature,14
+8,0,Masala dosa,13
+8,1,Paneer roll,13
+8,2,Lemon tea,13
+8,3,Lemon tea,13
+8,4,Lemon tea,14
+8,5,Lemon tea,13
+8,6,Paneer roll,17
+8,7,Masala dosa,10
+8,8,Samosa,14
+8,9,Lemon tea,14
+8,10,Lemon tea,12
+8,11,Paneer roll,14
+9,0,Samosa,10
+9,1,Veg momos,13
+9,2,Paneer roll,13
+9,3,Veg momos,9
+9,4,Veg momos,16
+9,5,Veg momos,13
+9,6,Lemon tea,12
+9,7,Veg momos,14
+9,8,Lemon tea,17
+9,9,Paneer roll,12
+9,10,Lemon tea,10
+9,11,Poha,14
+10,0,Paneer roll,17
+10,1,Paneer roll,14
+10,2,Paneer roll,9
+10,3,Paneer roll,10
+10,4,Paneer roll,14
+10,5,Paneer roll,16
+10,6,Paneer roll,14
+10,7,Paneer roll,12
+10,8,Paneer roll,17
+10,9,Paneer roll,9
+10,10,Paneer roll,9
+10,11,Paneer roll,14
+11,0,Chole bhature,10
+11,1,Chole bhature,12
+11,2,Veg momos,13
+11,3,Chole bhature,13
+11,4,Chole bhature,13
+11,5,Chole bhature,13
+11,6,Chole bhature,9
+11,7,Chole bhature,13
+11,8,Veg momos,13
+11,9,Cold coffee,14
+11,10,Chole bhature,14
+11,11,Veg momos,14
+12,0,Cold coffee,9
+12,1,Veg momos,12
+12,2,Cold coffee,12
+12,3,Cold coffee,9
+12,4,Cold coffee,16
+12,5,Cold coffee,12
+12,6,Cold coffee,10
+12,7,Samosa,17
+12,8,Cold coffee,14
+12,9,Cold coffee,14
+12,10,Cold coffee,13
+12,11,Veg momos,9
+13,0,Veg momos,13
+13,1,Masala dosa,13
+13,2,Cold coffee,12
+13,3,Veg momos,13
+13,4,Veg momos,14
+13,5,Veg momos,9
+13,6,Veg momos,13
+13,7,Veg momos,16
+13,8,Cold coffee,14
+13,9,Paneer roll,13
+13,10,Cold coffee,13
+13,11,Veg momos,12
+14,0,Lemon tea,14
+14,1,Lemon tea,14
+14,2,Lemon tea,14
+14,3,Samosa,10
+14,4,Samosa,13
+14,5,Lemon tea,14
+14,6,Chole bhature,17
+14,7,Samosa,14
+14,8,Chole bhature,12
+14,9,Lemon tea,9
+14,10,Lemon tea,13
+14,11,Lemon tea,13
+15,0,Veg momos,16
+15,1,Samosa,12
+15,2,Masala dosa,16
+15,3,Lemon tea,13
+15,4,Cold coffee,9
+15,5,Lemon tea,16
+15,6,Lemon tea,12
+15,7,Lemon tea,12
+15,8,Samosa,12
+15,9,Cold coffee,13
+15,10,Veg momos,16
+15,11,Cold coffee,10
+16,0,Chole bhature,12
+16,1,Poha,17
+16,2,Masala dosa,13
+16,3,Masala dosa,16
+16,4,Lemon tea,12
+16,5,Poha,13
+16,6,Cold coffee,13
+16,7,Masala dosa,12
+16,8,Masala dosa,12
+16,9,Masala dosa,16
+16,10,Poha,13
+16,11,Veg momos,14
+17,0,Chole bhature,9
+17,1,Chole bhature,13
+17,2,Chole bhature,14
+17,3,Poha,12
+17,4,Masala dosa,13
+17,5,Poha,10
+17,6,Poha,9
+17,7,Chole bhature,13
+17,8,Poha,13
+17,9,Chole bhature,16
+17,10,Chole bhature,12
+17,11,Poha,13
+18,0,Lemon tea,16
+18,1,Lemon tea,12
+18,2,Samosa,16
+18,3,Lemon tea,17
+18,4,Lemon tea,13
+18,5,Lemon tea,13
+18,6,Lemon tea,12
+18,7,Samosa,13
+18,8,Lemon tea,13
+18,9,Chole bhature,9
+18,10,Chole bhature,12
+18,11,Lemon tea,12
+19,0,Samosa,12
+19,1,Masala dosa,16
+19,2,Masala dosa,13
+19,3,Masala dosa,16
+19,4,Samosa,13
+19,5,Samosa,13
+19,6,Samosa,14
+19,7,Samosa,14
+19,8,Samosa,13
+19,9,Samosa,9
+19,10,Samosa,13
+19,11,Samosa,10
+20,0,Paneer roll,14
+20,1,Lemon tea,10
+20,2,Lemon tea,16
+20,3,Cold coffee,10
+20,4,Masala dosa,14
+20,5,Cold coffee,17
+20,6,Lemon tea,14
+20,7,Cold coffee,13
+20,8,Paneer roll,13
+20,9,Paneer roll,13
+20,10,Cold coffee,17
+20,11,Cold coffee,12
+21,0,Poha,14
+21,1,Poha,10
+21,2,Poha,12
+21,3,Samosa,16
+21,4,Lemon tea,17
+21,5,Veg momos,17
+21,6,Poha,10
+21,7,Veg momos,13
+21,8,Poha,16
+21,9,Poha,13
+21,10,Poha,12
+21,11,Poha,16
+22,0,Cold coffee,12
+22,1,Chole bhature,12
+22,2,Lemon tea,12
+22,3,Lemon tea,16
+22,4,Veg momos,13
+22,5,Cold coffee,13
+22,6,Masala dosa,13
+22,7,Lemon tea,10
+22,8,Lemon tea,13
+22,9,Samosa,12
+22,10,Chole bhature,12
+22,11,Masala dosa,9
+23,0,Paneer roll,14
+23,1,Lemon tea,12
+23,2,Paneer roll,13
+23,3,Lemon tea,9
+23,4,Masala dosa,12
+23,5,Masala dosa,13
+23,6,Paneer roll,12
+23,7,Lemon tea,13
+23,8,Paneer roll,12
+23,9,Paneer roll,13
+23,10,Poha,13
+23,11,Masala dosa,17
+24,0,Veg momos,14
+24,1,Chole bhature,17
+24,2,Chole bhature,13
+24,3,Chole bhature,13
+24,4,Chole bhature,10
+24,5,Cold coffee,14
+24,6,Chole bhature,14
+24,7,Chole bhature,12
+24,8,Poha,14
+24,9,Cold coffee,12
+24,10,Chole bhature,10
+24,11,Chole bhature,10
+25,0,Poha,12
+25,1,Poha,13
+25,2,Poha,12
+25,3,Lemon tea,17
+25,4,Lemon tea,16
+25,5,Lemon tea,14
+25,6,Poha,14
+25,7,Poha,13
+25,8,Poha,13
+25,9,Poha,12
+25,10,Poha,13
+25,11,Lemon tea,16
+26,0,Cold coffee,14
+26,1,Samosa,16
+26,2,Samosa,10
+26,3,Cold coffee,12
+26,4,Samosa,13
+26,5,Samosa,14
+26,6,Samosa,17
+26,7,Veg momos,13
+26,8,Samosa,14
+26,9,Paneer roll,12
+26,10,Veg momos,13
+26,11,Cold coffee,14
+27,0,Masala dosa,14
+27,1,Poha,14
+27,2,Masala dosa,12
+27,3,Poha,16
+27,4,Poha,13
+27,5,Chole bhature,10
+27,6,Chole bhature,14
+27,7,Cold coffee,14
+27,8,Cold coffee,14
+27,9,Chole bhature,13
+27,10,Poha,12
+27,11,Masala dosa,10
+28,0,Poha,13
+28,1,Chole bhature,14
+28,2,Poha,9
+28,3,Poha,13
+28,4,Poha,13
+28,5,Poha,16
+28,6,Poha,13
+28,7,Poha,13
+28,8,Poha,13
+28,9,Masala dosa,9
+28,10,Samosa,12
+28,11,Veg momos,13
+29,0,Masala dosa,12
+29,1,Masala dosa,9
+29,2,Chole bhature,12
+29,3,Poha,12
+29,4,Masala dosa,17
+29,5,Masala dosa,10
+29,6,Masala dosa,13
+29,7,Cold coffee,16
+29,8,Masala dosa,16
+29,9,Masala dosa,17
+29,10,Masala dosa,13
+29,11,Masala dosa,17
+30,0,Masala dosa,17
+30,1,Chole bhature,12
+30,2,Chole bhature,13
+30,3,Veg momos,14
+30,4,Masala dosa,12
+30,5,Masala dosa,13
+30,6,Paneer roll,12
+30,7,Masala dosa,13
+30,8,Paneer roll,13
+30,9,Lemon tea,12
+30,10,Cold coffee,17
+30,11,Masala dosa,14
+31,0,Masala dosa,13
+31,1,Samosa,12
+31,2,Chole bhature,13
+31,3,Lemon tea,17
+31,4,Masala dosa,16
+31,5,Lemon tea,13
+31,6,Masala dosa,13
+31,7,Chole bhature,16
+31,8,Lemon tea,13
+31,9,Chole bhature,13
+31,10,Chole bhature,13
+31,11,Samosa,10
+32,0,Masala dosa,10
+32,1,Masala dosa,12
+32,2,Masala dosa,17
+32,3,Lemon tea,16
+32,4,Chole bhature,10
+32,5,Masala dosa,16
+32,6,Masala dosa,13
+32,7,Masala dosa,9
+32,8,Lemon tea,17
+32,9,Cold coffee,9
+32,10,Lemon tea,12
+32,11,Lemon tea,9
+33,0,Cold coffee,10
+33,1,Cold coffee,14
+33,2,Cold coffee,17
+33,3,Masala dosa,17
+33,4,Cold coffee,14
+33,5,Cold coffee,13
+33,6,Cold coffee,17
+33,7,Cold coffee,13
+33,8,Cold coffee,13
+33,9,Masala dosa,13
+33,10,Cold coffee,9
+33,11,Poha,13
+34,0,Poha,17
+34,1,Poha,10
+34,2,Lemon tea,13
+34,3,Lemon tea,13
+34,4,Chole bhature,13
+34,5,Paneer roll,12
+34,6,Poha,14
+34,7,Lemon tea,12
+34,8,Lemon tea,12
+34,9,Chole bhature,12
+34,10,Paneer roll,13
+34,11,Poha,13
+35,0,Paneer roll,13
+35,1,Samosa,14
+35,2,Paneer roll,17
+35,3,Samosa,13
+35,4,Samosa,13
+35,5,Paneer roll,13
+35,6,Poha,14
+35,7,Samosa,12
+35,8,Lemon tea,14
+35,9,Poha,12
+35,10,Poha,17
+35,11,Paneer roll,12
+36,0,Samosa,14
+36,1,Samosa,13
+36,2,Chole bhature,12
+36,3,Chole bhature,12
+36,4,Chole bhature,13
+36,5,Chole bhature,14
+36,6,Chole bhature,12
+36,7,Chole bhature,13
+36,8,Chole bhature,13
+36,9,Lemon tea,14
+36,10,Samosa,13
+36,11,Lemon tea,16
+37,0,Lemon tea,16
+37,1,Samosa,16
+37,2,Chole bhature,12
+37,3,Poha,12
+37,4,Chole bhature,17
+37,5,Chole bhature,13
+37,6,Chole bhature,12
+37,7,Samosa,9
+37,8,Samosa,13
+37,9,Chole bhature,14
+37,10,Samosa,12
+37,11,Samosa,12
+38,0,Chole bhature,16
+38,1,Poha,13
+38,2,Chole bhature,13
+38,3,Chole bhature,12
+38,4,Samosa,13
+38,5,Poha,13
+38,6,Chole bhature,17
+38,7,Samosa,13
+38,8,Poha,12
+38,9,Chole bhature,14
+38,10,Chole bhature,13
+38,11,Cold coffee,12
+39,0,Lemon tea,9
+39,1,Samosa,12
+39,2,Chole bhature,14
+39,3,Lemon tea,14
+39,4,Paneer roll,14
+39,5,Samosa,16
+39,6,Lemon tea,14
+39,7,Chole bhature,14
+39,8,Chole bhature,10
+39,9,Samosa,13
+39,10,Paneer roll,13
+39,11,Lemon tea,14
+40,0,Cold coffee,16
+40,1,Cold coffee,14
+40,2,Poha,17
+40,3,Poha,12
+40,4,Cold coffee,12
+40,5,Poha,14
+40,6,Cold coffee,9
+40,7,Cold coffee,14
+40,8,Chole bhature,13
+40,9,Poha,12
+40,10,Cold coffee,9
+40,11,Chole bhature,17
+41,0,Veg momos,13
+41,1,Chole bhature,13
+41,2,Samosa,16
+41,3,Veg momos,12
+41,4,Lemon tea,10
+41,5,Lemon tea,17
+41,6,Chole bhature,12
+41,7,Masala dosa,12
+41,8,Masala dosa,10
+41,9,Masala dosa,17
+41,10,Samosa,10
+41,11,Samosa,13
+42,0,Masala dosa,16
+42,1,Chole bhature,14
+42,2,Veg momos,12
+42,3,Chole bhature,17
+42,4,Chole bhature,13
+42,5,Veg momos,13
+42,6,Veg momos,13
+42,7,Veg momos,10
+42,8,Veg momos,14
+42,9,Chole bhature,9
+42,10,Masala dosa,13
+42,11,Chole bhature,12
+43,0,Lemon tea,13
+43,1,Chole bhature,13
+43,2,Chole bhature,12
+43,3,Poha,9
+43,4,Lemon tea,14
+43,5,Poha,9
+43,6,Lemon tea,12
+43,7,Poha,12
+43,8,Poha,12
+43,9,Lemon tea,13
+43,10,Lemon tea,12
+43,11,Lemon tea,13
+44,0,Poha,12
+44,1,Lemon tea,13
+44,2,Lemon tea,13
+44,3,Lemon tea,13
+44,4,Poha,12
+44,5,Poha,10
+44,6,Lemon tea,16
+44,7,Lemon tea,12
+44,8,Masala dosa,13
+44,9,Cold coffee,12
+44,10,Poha,14
+44,11,Masala dosa,9
+45,0,Chole bhature,13
+45,1,Veg momos,13
+45,2,Masala dosa,12
+45,3,Poha,13
+45,4,Veg momos,9
+45,5,Poha,13
+45,6,Poha,14
+45,7,Masala dosa,14
+45,8,Poha,13
+45,9,Masala dosa,12
+45,10,Veg momos,12
+45,11,Masala dosa,13
+46,0,Masala dosa,14
+46,1,Paneer roll,14
+46,2,Poha,13
+46,3,Lemon tea,12
+46,4,Poha,14
+46,5,Cold coffee,12
+46,6,Samosa,13
+46,7,Cold coffee,14
+46,8,Poha,16
+46,9,Cold coffee,16
+46,10,Samosa,13
+46,11,Paneer roll,12
+47,0,Poha,13
+47,1,Samosa,12
+47,2,Paneer roll,9
+47,3,Paneer roll,10
+47,4,Samosa,13
+47,5,Veg momos,12
+47,6,Paneer roll,13
+47,7,Poha,14
+47,8,Poha,9
+47,9,Paneer roll,13
+47,10,Paneer roll,16
+47,11,Samosa,13
+48,0,Chole bhature,17
+48,1,Samosa,13
+48,2,Paneer roll,12
+48,3,Paneer roll,17
+48,4,Chole bhature,10
+48,5,Cold coffee,17
+48,6,Cold coffee,13
+48,7,Samosa,13
+48,8,Samosa,13
+48,9,Paneer roll,12
+48,10,Poha,16
+48,11,Samosa,12
+49,0,Lemon tea,9
+49,1,Poha,10
+49,2,Cold coffee,14
+49,3,Lemon tea,16
+49,4,Lemon tea,13
+49,5,Lemon tea,14
+49,6,Cold coffee,12
+49,7,Lemon tea,13
+49,8,Lemon tea,12
+49,9,Lemon tea,9
+49,10,Chole bhature,12
+49,11,Poha,10
+50,0,Lemon tea,16
+50,1,Lemon tea,14
+50,2,Lemon tea,12
+50,3,Lemon tea,10
+50,4,Chole bhature,14
+50,5,Masala dosa,14
+50,6,Lemon tea,14
+50,7,Lemon tea,13
+50,8,Paneer roll,10
+50,9,Chole bhature,13
+50,10,Paneer roll,13
+50,11,Samosa,13
+51,0,Samosa,14
+51,1,Masala dosa,16
+51,2,Masala dosa,13
+51,3,Chole bhature,16
+51,4,Poha,12
+51,5,Chole bhature,10
+51,6,Masala dosa,14
+51,7,Chole bhature,13
+51,8,Chole bhature,9
+51,9,Chole bhature,12
+51,10,Paneer roll,10
+51,11,Masala dosa,16
+52,0,Cold coffee,13
+52,1,Cold coffee,16
+52,2,Chole bhature,14
+52,3,Samosa,9
+52,4,Samosa,12
+52,5,Samosa,10
+52,6,Samosa,14
+52,7,Poha,10
+52,8,Poha,13
+52,9,Chole bhature,12
+52,10,Cold coffee,13
+52,11,Cold coffee,13
+53,0,Poha,13
+53,1,Poha,13
+53,2,Poha,14
+53,3,Paneer roll,14
+53,4,Poha,13
+53,5,Paneer roll,14
+53,6,Veg momos,16
+53,7,Poha,13
+53,8,Paneer roll,16
+53,9,Poha,13
+53,10,Paneer roll,12
+53,11,Poha,12
+54,0,Veg momos,13
+54,1,Veg momos,13
+54,2,Samosa,13
+54,3,Masala dosa,17
+54,4,Veg momos,13
+54,5,Veg momos,13
+54,6,Samosa,12
+54,7,Samosa,13
+54,8,Masala dosa,9
+54,9,Masala dosa,13
+54,10,Lemon tea,12
+54,11,Veg momos,12
+55,0,Samosa,16
+55,1,Masala dosa,10
+55,2,Samosa,9
+55,3,Poha,12
+55,4,Samosa,13
+55,5,Poha,13
+55,6,Veg momos,17
+55,7,Masala dosa,16
+55,8,Lemon tea,13
+55,9,Poha,14
+55,10,Poha,12
+55,11,Poha,13
+56,0,Masala dosa,17
+56,1,Chole bhature,14
+56,2,Paneer roll,13
+56,3,Masala dosa,13
+56,4,Paneer roll,13
+56,5,Cold coffee,12
+56,6,Cold coffee,10
+56,7,Paneer roll,13
+56,8,Paneer roll,14
+56,9,Cold coffee,16
+56,10,Cold coffee,13
+56,11,Paneer roll,12
+57,0,Samosa,13
+57,1,Samosa,16
+57,2,Paneer roll,13
+57,3,Samosa,14
+57,4,Samosa,13
+57,5,Samosa,13
+57,6,Chole bhature,17
+57,7,Samosa,12
+57,8,Samosa,13
+57,9,Paneer roll,9
+57,10,Samosa,13
+57,11,Samosa,14
+58,0,Poha,13
+58,1,Lemon tea,13
+58,2,Poha,14
+58,3,Masala dosa,13
+58,4,Chole bhature,10
+58,5,Lemon tea,13
+58,6,Veg momos,13
+58,7,Poha,10
+58,8,Poha,16
+58,9,Lemon tea,14
+58,10,Poha,10
+58,11,Poha,17
+59,0,Chole bhature,10
+59,1,Paneer roll,12
+59,2,Chole bhature,10
+59,3,Chole bhature,13
+59,4,Paneer roll,12
+59,5,Paneer roll,13
+59,6,Chole bhature,17
+59,7,Paneer roll,17
+59,8,Paneer roll,16
+59,9,Paneer roll,13
+59,10,Chole bhature,14
+59,11,Paneer roll,17
+60,0,Samosa,12
+60,1,Masala dosa,9
+60,2,Masala dosa,13
+60,3,Samosa,13
+60,4,Cold coffee,14
+60,5,Veg momos,13
+60,6,Masala dosa,9
+60,7,Lemon tea,14
+60,8,Poha,9
+60,9,Lemon tea,14
+60,10,Poha,13
+60,11,Lemon tea,14
+61,0,Samosa,10
+61,1,Lemon tea,17
+61,2,Samosa,13
+61,3,Samosa,13
+61,4,Paneer roll,9
+61,5,Paneer roll,13
+61,6,Samosa,14
+61,7,Samosa,16
+61,8,Samosa,13
+61,9,Samosa,12
+61,10,Samosa,12
+61,11,Samosa,16
+62,0,Masala dosa,14
+62,1,Masala dosa,16
+62,2,Cold coffee,16
+62,3,Veg momos,14
+62,4,Lemon tea,16
+62,5,Poha,13
+62,6,Masala dosa,14
+62,7,Masala dosa,17
+62,8,Masala dosa,13
+62,9,Poha,12
+62,10,Masala dosa,13
+62,11,Masala dosa,12
+63,0,Veg momos,13
+63,1,Masala dosa,14
+63,2,Veg momos,14
+63,3,Lemon tea,13
+63,4,Lemon tea,13
+63,5,Lemon tea,17
+63,6,Lemon tea,12
+63,7,Paneer roll,9
+63,8,Lemon tea,16
+63,9,Poha,13
+63,10,Lemon tea,16
+63,11,Lemon tea,13
+64,0,Samosa,14
+64,1,Paneer roll,10
+64,2,Masala dosa,16
+64,3,Samosa,12
+64,4,Poha,12
+64,5,Chole bhature,13
+64,6,Samosa,13
+64,7,Chole bhature,13
+64,8,Chole bhature,16
+64,9,Paneer roll,14
+64,10,Chole bhature,14
+64,11,Samosa,12
+65,0,Poha,17
+65,1,Samosa,14
+65,2,Cold coffee,17
+65,3,Samosa,14
+65,4,Samosa,9
+65,5,Samosa,13
+65,6,Cold coffee,13
+65,7,Chole bhature,10
+65,8,Samosa,10
+65,9,Cold coffee,13
+65,10,Samosa,14
+65,11,Samosa,13
+66,0,Samosa,16
+66,1,Masala dosa,9
+66,2,Poha,13
+66,3,Poha,13
+66,4,Poha,17
+66,5,Masala dosa,14
+66,6,Samosa,17
+66,7,Poha,14
+66,8,Samosa,12
+66,9,Cold coffee,14
+66,10,Poha,13
+66,11,Samosa,16
+67,0,Samosa,12
+67,1,Cold coffee,17
+67,2,Samosa,13
+67,3,Masala dosa,13
+67,4,Masala dosa,13
+67,5,Masala dosa,10
+67,6,Masala dosa,10
+67,7,Lemon tea,13
+67,8,Cold coffee,9
+67,9,Masala dosa,13
+67,10,Masala dosa,12
+67,11,Masala dosa,12
+68,0,Samosa,13
+68,1,Samosa,13
+68,2,Lemon tea,10
+68,3,Samosa,13
+68,4,Masala dosa,17
+68,5,Samosa,17
+68,6,Masala dosa,14
+68,7,Samosa,13
+68,8,Masala dosa,13
+68,9,Samosa,12
+68,10,Samosa,9
+68,11,Masala dosa,17
+69,0,Paneer roll,12
+69,1,Lemon tea,12
+69,2,Lemon tea,17
+69,3,Lemon tea,12
+69,4,Lemon tea,10
+69,5,Poha,13
+69,6,Veg momos,12
+69,7,Lemon tea,12
+69,8,Lemon tea,14
+69,9,Samosa,10
+69,10,Paneer roll,12
+69,11,Poha,12
+70,0,Cold coffee,9
+70,1,Poha,9
+70,2,Paneer roll,12
+70,3,Paneer roll,14
+70,4,Poha,12
+70,5,Poha,13
+70,6,Chole bhature,14
+70,7,Masala dosa,17
+70,8,Paneer roll,16
+70,9,Paneer roll,12
+70,10,Paneer roll,10
+70,11,Masala dosa,13
+71,0,Samosa,12
+71,1,Veg momos,13
+71,2,Veg momos,14
+71,3,Veg momos,12
+71,4,Paneer roll,17
+71,5,Chole bhature,13
+71,6,Cold coffee,12
+71,7,Samosa,13
+71,8,Veg momos,14
+71,9,Lemon tea,14
+71,10,Cold coffee,13
+71,11,Veg momos,17
+72,0,Masala dosa,14
+72,1,Lemon tea,9
+72,2,Veg momos,16
+72,3,Poha,16
+72,4,Chole bhature,12
+72,5,Masala dosa,13
+72,6,Masala dosa,12
+72,7,Veg momos,14
+72,8,Masala dosa,14
+72,9,Masala dosa,12
+72,10,Paneer roll,13
+72,11,Paneer roll,16
+73,0,Cold coffee,13
+73,1,Cold coffee,12
+73,2,Masala dosa,12
+73,3,Masala dosa,12
+73,4,Masala dosa,12
+73,5,Masala dosa,12
+73,6,Masala dosa,13
+73,7,Lemon tea,14
+73,8,Lemon tea,13
+73,9,Masala dosa,10
+73,10,Samosa,14
+73,11,Masala dosa,16
+74,0,Veg momos,17
+74,1,Poha,17
+74,2,Poha,10
+74,3,Poha,13
+74,4,Masala dosa,10
+74,5,Cold coffee,9
+74,6,Poha,17
+74,7,Poha,14
+74,8,Masala dosa,14
+74,9,Veg momos,16
+74,10,Cold coffee,9
+74,11,Veg momos,17
+75,0,Lemon tea,12
+75,1,Lemon tea,14
+75,2,Samosa,17
+75,3,Veg momos,17
+75,4,Masala dosa,9
+75,5,Masala dosa,10
+75,6,Samosa,13
+75,7,Paneer roll,14
+75,8,Samosa,10
+75,9,Masala dosa,13
+75,10,Veg momos,12
+75,11,Samosa,12
+76,0,Paneer roll,17
+76,1,Paneer roll,10
+76,2,Lemon tea,12
+76,3,Paneer roll,16
+76,4,Paneer roll,17
+76,5,Paneer roll,12
+76,6,Lemon tea,9
+76,7,Paneer roll,10
+76,8,Masala dosa,13
+76,9,Paneer roll,9
+76,10,Paneer roll,9
+76,11,Paneer roll,12
+77,0,Veg momos,13
+77,1,Samosa,17
+77,2,Veg momos,13
+77,3,Lemon tea,9
+77,4,Veg momos,12
+77,5,Samosa,17
+77,6,Chole bhature,9
+77,7,Cold coffee,9
+77,8,Lemon tea,9
+77,9,Veg momos,17
+77,10,Veg momos,13
+77,11,Samosa,9
+78,0,Veg momos,16
+78,1,Cold coffee,13
+78,2,Veg momos,16
+78,3,Cold coffee,10
+78,4,Poha,14
+78,5,Poha,13
+78,6,Chole bhature,13
+78,7,Chole bhature,10
+78,8,Cold coffee,12
+78,9,Cold coffee,13
+78,10,Poha,13
+78,11,Cold coffee,14
+79,0,Samosa,13
+79,1,Paneer roll,12
+79,2,Paneer roll,17
+79,3,Paneer roll,12
+79,4,Samosa,13
+79,5,Cold coffee,13
+79,6,Paneer roll,10
+79,7,Masala dosa,17
+79,8,Samosa,14
+79,9,Chole bhature,9
+79,10,Paneer roll,14
+79,11,Paneer roll,9
