@@ -1,4 +1,4 @@
-"""Predict a user's next dish from past orders (SYNTHETIC data). Run demo.py first."""
+"""Predict a user's next dish from synthetic orders."""
 from pathlib import Path
 import joblib, pandas as pd, matplotlib
 matplotlib.use("Agg")
@@ -7,7 +7,18 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score, precision_recall_fscore_support, ConfusionMatrixDisplay
 
 ROOT = Path(__file__).resolve().parents[1]
-orders = pd.read_csv(ROOT/"datasets/synthetic_orders.csv").sort_values(["user","seq"])
+DATASETS = ROOT / "datasets"
+MODELS = ROOT / "models"
+SCREENSHOTS = ROOT / "screenshots"
+for output_dir in (DATASETS, MODELS, SCREENSHOTS):
+    output_dir.mkdir(parents=True, exist_ok=True)
+
+orders_path = DATASETS / "synthetic_orders.csv"
+if not orders_path.exists():
+    from demo import synthetic_orders
+
+    synthetic_orders().to_csv(orders_path, index=False)
+orders = pd.read_csv(orders_path).sort_values(["user","seq"])
 items = sorted(orders.item.unique())
 
 # Features use only the orders placed BEFORE the one being predicted
@@ -32,7 +43,7 @@ print("train", len(train), "test", len(test))
 
 ConfusionMatrixDisplay.from_predictions(test.target, pred, labels=items, xticks_rotation=45, cmap="Oranges")
 plt.title("Next-dish prediction (synthetic data)"); plt.tight_layout()
-plt.savefig(ROOT/"screenshots/confusion_matrix.png", dpi=130)
-path = ROOT/"models/next_dish.joblib"
+plt.savefig(SCREENSHOTS / "confusion_matrix.png", dpi=130)
+path = MODELS / "next_dish.joblib"
 joblib.dump(model, path)
 assert (joblib.load(path).predict(test[X]) == pred).all()

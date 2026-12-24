@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+ai-ml/models/*
+!ai-ml/models/.gitignore
+ai-ml/screenshots/recommendations.png
