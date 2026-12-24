@@ -9,4 +9,15 @@
     </ScrollView>
     <TextView android:id="@+id/total" android:layout_width="wrap_content"
         android:layout_height="wrap_content" android:textSize="20sp" />
+    <TextView android:id="@+id/orderStatus" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:text="No recent order" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/placeOrder" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1" android:text="Place order" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/signOut" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1" android:text="Sign out" />
+    </LinearLayout>
 </LinearLayout>

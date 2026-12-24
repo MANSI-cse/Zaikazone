@@ -7,11 +7,15 @@ import android.os.Looper
 import android.view.Gravity
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
+import com.google.firebase.auth.FirebaseAuth
 
 class SplashActivity : AppCompatActivity() {
     private val handler = Handler(Looper.getMainLooper())
     private val openMenu = Runnable {
-        startActivity(Intent(this, MainActivity::class.java))
+        val configured = FirebaseInitializer.ensureConfigured(this)
+        val destination = if (configured && FirebaseAuth.getInstance().currentUser != null)
+            MainActivity::class.java else AuthActivity::class.java
+        startActivity(Intent(this, destination))
         finish()
     }
 

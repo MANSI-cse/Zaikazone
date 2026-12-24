@@ -3,11 +3,15 @@
 An Android food pre-ordering starter project with small Python recommendation
 and sentiment demos.
 
-> **Status:** Android work is in progress. The app currently has a sample menu
-> and in-memory cart, not a complete pre-ordering product. The Python scripts
-> and focused tests run locally. Firebase configuration and rules are present,
-> but the app is not connected to Firebase; production authentication,
-> ordering, and recommendation serving are not implemented.
+> **Status:** This repository contains a working Android starter with Firebase
+> Phone Authentication and Firestore menu/order flows when configured locally,
+> plus local Python demos and emulator-tested Firestore rules. It is not a
+> production food-ordering system. Firebase, payment, trusted server-side
+> pricing, admin tooling, recommendation serving, and real data are not all
+> implemented.
+>
+> **Data notice:** all datasets and review examples in this repository are
+> synthetic. The reported demo metrics are not evidence of real-world accuracy.
 
 ## Repository layout
 
@@ -41,9 +45,16 @@ Both scripts create their output directories as needed. The dataset is
 synthetic; generated metrics describe only this synthetic demo and are not
 real-world measurements.
 
-The current scripts produce a synthetic recommendation hit@3 of 0.825
-(popularity baseline 0.450) and next-dish accuracy of 0.362. These are not
-comparable to the original reported figure.
+The current scripts produce, on their synthetic data:
+
+- Personalized recommendation hit@3: 0.825
+- Most-popular top-3 baseline: 0.450
+- Logistic-regression next-dish accuracy: 0.362
+- Logistic-regression top-3 accuracy: 0.683
+- Most-popular-dish top-3 baseline: 0.396
+
+These values are not comparable to real-world accuracy or to the original
+reported figure.
 
 The original project reported **87% prediction accuracy**. That figure has
 **not been reproduced** by this repository and should not be treated as a
@@ -67,9 +78,14 @@ Generated charts:
 
 ## Android app
 
-**In progress:** the Android app is a small starter implementation, not a
-complete feature set. It currently contains three Kotlin source files and
-provides only local sample menu and cart behavior.
+**Firebase-connected starter:** the Android app can sign in by phone OTP,
+read `foods` from Firestore, keep an in-memory cart, place `orders`, and listen
+for the latest order status. The app requires a local `android/firebase.properties`
+file and is not usable against Firebase until the project/app is configured.
+
+**Does not work or is not included:** real menu/seed data, server-side trusted
+price recalculation, payment processing, admin status management, App Check,
+notification delivery, and production recommendation serving.
 
 Requires JDK 17 and Android SDK Platform 35. From the repository root:
 
@@ -105,9 +121,20 @@ Firebase is not configured in the app.
 Firestore rules are in `backend/firebase/firestore.rules`. Signed-in users can
 read the shared food catalog, while profile, order, review, and recommendation
 documents are restricted to their owner. Admin-only catalog writes and
-order-status updates use the `admin` custom claim. A trusted backend that
-recalculates order totals and checks food availability is still needed before
-real use.
+order-status updates use the `admin` custom claim. Emulator tests pass for
+catalog authentication, cross-user order isolation, valid order creation, and
+admin-only status updates.
+
+Run them with:
+
+```bash
+cd backend/firebase
+npm install
+npm test
+```
+
+A trusted backend that recalculates order totals and checks food availability
+is still needed before real use.
 
 ## Validation
 

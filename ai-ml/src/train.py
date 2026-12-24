@@ -39,6 +39,21 @@ baseline = [train.target.mode()[0]] * len(test)
 for name, p in [("Logistic regression", pred), ("Most popular dish", baseline)]:
     pr, rc, f1, _ = precision_recall_fscore_support(test.target, p, average="macro", zero_division=0)
     print(f"{name}: accuracy={accuracy_score(test.target,p):.3f} precision={pr:.3f} recall={rc:.3f} f1={f1:.3f}")
+
+popular_items = train.target.value_counts().head(3).index.tolist()
+top3_predictions = [
+    set(model.classes_[probs.argsort()[-3:][::-1]])
+    for probs in model.predict_proba(test[X])
+]
+top3_model_accuracy = sum(
+    actual in predicted for actual, predicted in zip(test.target, top3_predictions)
+) / len(test)
+top3_baseline_accuracy = sum(actual in popular_items for actual in test.target) / len(test)
+print(
+    "Top-3 accuracy: "
+    f"model={top3_model_accuracy:.3f} "
+    f"most-popular-baseline={top3_baseline_accuracy:.3f}"
+)
 print("train", len(train), "test", len(test))
 
 ConfusionMatrixDisplay.from_predictions(test.target, pred, labels=items, xticks_rotation=45, cmap="Oranges")
