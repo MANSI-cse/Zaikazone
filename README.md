@@ -3,10 +3,11 @@
 An Android food pre-ordering starter project with small Python recommendation
 and sentiment demos.
 
-> **Status:** the Android sample menu and in-memory cart build as an Android
-> app. The Python scripts and focused tests run locally. Firebase configuration
-> and rules are present, but the app is not connected to Firebase; production
-> ordering, authentication, and recommendation serving are not implemented.
+> **Status:** Android work is in progress. The app currently has a sample menu
+> and in-memory cart, not a complete pre-ordering product. The Python scripts
+> and focused tests run locally. Firebase configuration and rules are present,
+> but the app is not connected to Firebase; production authentication,
+> ordering, and recommendation serving are not implemented.
 
 ## Repository layout
 
@@ -48,6 +49,16 @@ The original project reported **87% prediction accuracy**. That figure has
 **not been reproduced** by this repository and should not be treated as a
 verified result.
 
+The synthetic next-dish result is low for several concrete reasons: the
+demonstration has only 960 synthetic orders across eight dishes and no real
+user behavior, the train/test split is sequence-based with limited per-user
+history, and the logistic-regression model uses aggregate dish-history
+features rather than a trained sequence model. Improvements would include
+collecting and validating a larger real-world dataset, using a chronological
+split and tuning/cross-validation, adding time, recency, meal, and context
+features, and testing sequence or collaborative recommendation models. Real
+user and item data would also require cold-start, privacy, and leakage checks.
+
 Generated charts:
 
 ![Synthetic preorder analytics](ai-ml/screenshots/preorder_analytics.png)
@@ -56,12 +67,33 @@ Generated charts:
 
 ## Android app
 
+**In progress:** the Android app is a small starter implementation, not a
+complete feature set. It currently contains three Kotlin source files and
+provides only local sample menu and cart behavior.
+
 Requires JDK 17 and Android SDK Platform 35. From the repository root:
 
 ```bash
 cd android
 ./gradlew assembleDebug
 ```
+
+## Web demo
+
+A dependency-free local demo is available in [`demo/`](demo/). It includes
+Dashboard, Orders, Menu, and About views with navigation. It uses clearly
+marked sample data and is not an implementation of the Android app or a
+production backend.
+
+![ZaikaZone demo dashboard preview](demo/dashboard-preview.svg)
+
+To view it:
+
+```bash
+python -m http.server 4173 --directory demo
+```
+
+Then open `http://localhost:4173`.
 
 The debug APK is written to
 `android/app/build/outputs/apk/debug/app-debug.apk`. Open `android/` in

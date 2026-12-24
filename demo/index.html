@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZaikaZone Demo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <a class="brand" href="#dashboard" aria-label="ZaikaZone dashboard">
+        <span class="brand-mark">Z</span>
+        <span>ZaikaZone</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <button class="nav-item active" data-page="dashboard" type="button">
+          <span aria-hidden="true">▦</span> Dashboard
+        </button>
+        <button class="nav-item" data-page="orders" type="button">
+          <span aria-hidden="true">▤</span> Orders
+        </button>
+        <button class="nav-item" data-page="menu" type="button">
+          <span aria-hidden="true">◇</span> Menu
+        </button>
+        <button class="nav-item" data-page="about" type="button">
+          <span aria-hidden="true">i</span> About
+        </button>
+      </nav>
+      <div class="demo-note">
+        <strong>Demo mode</strong>
+        <span>Local sample data</span>
+      </div>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <div>
+          <p class="eyebrow" id="eyebrow">Overview</p>
+          <h1 id="page-title">Dashboard</h1>
+        </div>
+        <div class="avatar" aria-label="Demo user">AZ</div>
+      </header>
+
+      <section class="page active" id="dashboard">
+        <div class="metrics">
+          <article class="metric">
+            <div class="metric-icon orange">₹</div>
+            <div><span>Pre-orders</span><strong>248</strong><small>Demo total</small></div>
+          </article>
+          <article class="metric">
+            <div class="metric-icon green">✓</div>
+            <div><span>Ready</span><strong>36</strong><small>Local sample</small></div>
+          </article>
+          <article class="metric">
+            <div class="metric-icon blue">◷</div>
+            <div><span>Peak hour</span><strong>1 PM</strong><small>Synthetic activity</small></div>
+          </article>
+        </div>
+
+        <div class="dashboard-grid">
+          <article class="card chart-card">
+            <div class="card-heading">
+              <div><p class="eyebrow">Activity</p><h2>Pre-orders by hour</h2></div>
+              <span class="badge">Demo</span>
+            </div>
+            <div class="chart" role="img" aria-label="Synthetic pre-orders bar chart">
+              <div class="bars">
+                <span style="--height:30%"><b>9</b></span>
+                <span style="--height:44%"><b>10</b></span>
+                <span style="--height:72%"><b>12</b></span>
+                <span style="--height:100%"><b>1</b></span>
+                <span style="--height:68%"><b>2</b></span>
+                <span style="--height:52%"><b>4</b></span>
+                <span style="--height:48%"><b>5</b></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card popular-card">
+            <div class="card-heading">
+              <div><p class="eyebrow">Catalogue</p><h2>Popular dishes</h2></div>
+            </div>
+            <ul class="dish-list">
+              <li><span class="dish-icon dosa">MD</span><div><strong>Masala dosa</strong><small>42 sample orders</small></div><b>17%</b></li>
+              <li><span class="dish-icon momos">VM</span><div><strong>Veg momos</strong><small>38 sample orders</small></div><b>15%</b></li>
+              <li><span class="dish-icon coffee">CC</span><div><strong>Cold coffee</strong><small>31 sample orders</small></div><b>12%</b></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="page" id="orders">
+        <article class="card">
+          <div class="card-heading"><div><p class="eyebrow">Sample records</p><h2>Recent orders</h2></div><span class="badge">No backend</span></div>
+          <div class="table-wrap"><table><thead><tr><th>Order</th><th>Dish</th><th>Time</th><th>Status</th></tr></thead><tbody>
+            <tr><td>#1048</td><td>Masala dosa</td><td>12:45 PM</td><td><span class="status ready">Ready</span></td></tr>
+            <tr><td>#1047</td><td>Veg momos</td><td>12:38 PM</td><td><span class="status preparing">Preparing</span></td></tr>
+            <tr><td>#1046</td><td>Cold coffee</td><td>12:30 PM</td><td><span class="status ready">Ready</span></td></tr>
+          </tbody></table></div>
+        </article>
+      </section>
+
+      <section class="page" id="menu">
+        <div class="menu-grid">
+          <article class="card menu-item"><span class="dish-icon dosa">MD</span><h2>Masala dosa</h2><p>Local sample menu item</p><b>₹120</b></article>
+          <article class="card menu-item"><span class="dish-icon momos">VM</span><h2>Veg momos</h2><p>Local sample menu item</p><b>₹90</b></article>
+          <article class="card menu-item"><span class="dish-icon coffee">CC</span><h2>Cold coffee</h2><p>Local sample menu item</p><b>₹110</b></article>
+        </div>
+      </section>
+
+      <section class="page" id="about">
+        <article class="card about-card">
+          <p class="eyebrow">Project status</p>
+          <h2>A small, honest ZaikaZone demo</h2>
+          <p>This interface demonstrates local dashboard, menu, and navigation concepts. It is not a production ordering system.</p>
+          <div class="status-grid">
+            <div><strong>Android</strong><span>In progress: three Kotlin source files</span></div>
+            <div><strong>ML demo</strong><span>Synthetic data; next-dish accuracy 0.362</span></div>
+            <div><strong>Firebase</strong><span>Rules exist; app integration is incomplete</span></div>
+          </div>
+        </article>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
