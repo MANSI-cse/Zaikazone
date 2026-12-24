@@ -42,39 +42,50 @@
     <text x="924" y="202" fill="#7a7f87" font-family="Arial" font-size="11">Synthetic activity</text>
   </g>
 
-  <rect x="258" y="230" width="610" height="340" rx="16" fill="#fff" stroke="#ece8e2"/>
-  <text x="282" y="262" fill="#7a7f87" font-family="Arial" font-size="11" font-weight="700">ACTIVITY</text>
-  <text x="282" y="288" fill="#1f2937" font-family="Arial" font-size="17" font-weight="700">Pre-orders by hour</text>
-  <rect x="790" y="248" width="52" height="24" rx="12" fill="#fff1e8"/>
-  <text x="816" y="264" text-anchor="middle" fill="#c65320" font-family="Arial" font-size="11" font-weight="700">Demo</text>
+  <rect x="258" y="230" width="898" height="94" rx="16" fill="#435c45"/>
+  <circle cx="1072" cy="265" r="78" fill="#fff" opacity=".06"/>
+  <circle cx="1140" cy="328" r="52" fill="#f4bd68" opacity=".14"/>
+  <text x="290" y="260" fill="#e8c98b" font-family="Arial" font-size="10" font-weight="700" letter-spacing="1.5">FRESH FROM THE KITCHEN</text>
+  <text x="290" y="287" fill="#fffaf0" font-family="Arial" font-size="23" font-weight="700">Good food, ready when you are.</text>
+  <text x="290" y="309" fill="#e3e7da" font-family="Arial" font-size="12">Explore today's popular picks and pre-order with ease.</text>
+  <ellipse cx="1056" cy="278" rx="82" ry="29" fill="#f7f0db"/>
+  <ellipse cx="1056" cy="276" rx="70" ry="22" fill="#fffdf3"/>
+  <path d="M1000 279c8-15 30-21 54-20 24 1 46 7 56 18-16 10-36 15-58 14-23 0-40-4-52-12z" fill="#df9b4b" stroke="#bd7134" stroke-width="2"/>
+  <circle cx="1116" cy="267" r="10" fill="#9cab54"/>
+  <circle cx="1139" cy="280" r="9" fill="#dc8152"/>
+  <rect x="258" y="342" width="610" height="310" rx="16" fill="#fff" stroke="#ece8e2"/>
+  <text x="282" y="374" fill="#7a7f87" font-family="Arial" font-size="11" font-weight="700">ACTIVITY</text>
+  <text x="282" y="400" fill="#1f2937" font-family="Arial" font-size="17" font-weight="700">Pre-orders by hour</text>
+  <rect x="790" y="360" width="52" height="24" rx="12" fill="#fff1e8"/>
+  <text x="816" y="376" text-anchor="middle" fill="#c65320" font-family="Arial" font-size="11" font-weight="700">Demo</text>
   <g fill="#e66a32">
-    <rect x="328" y="470" width="44" height="48" rx="7"/>
-    <rect x="398" y="442" width="44" height="76" rx="7"/>
-    <rect x="468" y="386" width="44" height="132" rx="7"/>
-    <rect x="538" y="332" width="44" height="186" rx="7"/>
-    <rect x="608" y="398" width="44" height="120" rx="7"/>
-    <rect x="678" y="430" width="44" height="88" rx="7"/>
+    <rect x="328" y="582" width="44" height="48" rx="7"/>
+    <rect x="398" y="554" width="44" height="76" rx="7"/>
+    <rect x="468" y="498" width="44" height="132" rx="7"/>
+    <rect x="538" y="444" width="44" height="186" rx="7"/>
+    <rect x="608" y="510" width="44" height="120" rx="7"/>
+    <rect x="678" y="542" width="44" height="88" rx="7"/>
   </g>
   <g fill="#7a7f87" font-family="Arial" font-size="11" text-anchor="middle">
-    <text x="350" y="538">9</text><text x="420" y="538">10</text><text x="490" y="538">12</text>
-    <text x="560" y="538">1</text><text x="630" y="538">2</text><text x="700" y="538">4</text>
+    <text x="350" y="650">9</text><text x="420" y="650">10</text><text x="490" y="650">12</text>
+    <text x="560" y="650">1</text><text x="630" y="650">2</text><text x="700" y="650">4</text>
   </g>
 
-  <rect x="884" y="230" width="272" height="340" rx="16" fill="#fff" stroke="#ece8e2"/>
-  <text x="908" y="262" fill="#7a7f87" font-family="Arial" font-size="11" font-weight="700">CATALOGUE</text>
-  <text x="908" y="288" fill="#1f2937" font-family="Arial" font-size="17" font-weight="700">Popular dishes</text>
+  <rect x="884" y="342" width="272" height="310" rx="16" fill="#fff" stroke="#ece8e2"/>
+  <text x="908" y="374" fill="#7a7f87" font-family="Arial" font-size="11" font-weight="700">CATALOGUE</text>
+  <text x="908" y="400" fill="#1f2937" font-family="Arial" font-size="17" font-weight="700">Popular dishes</text>
   <g font-family="Arial">
-    <rect x="908" y="318" width="42" height="42" rx="12" fill="#d48b45"/>
-    <text x="929" y="344" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">MD</text>
-    <text x="962" y="337" fill="#1f2937" font-size="14" font-weight="700">Masala dosa</text>
-    <text x="962" y="354" fill="#7a7f87" font-size="11">42 sample orders</text>
-    <rect x="908" y="382" width="42" height="42" rx="12" fill="#7e9a61"/>
-    <text x="929" y="408" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">VM</text>
-    <text x="962" y="401" fill="#1f2937" font-size="14" font-weight="700">Veg momos</text>
-    <text x="962" y="418" fill="#7a7f87" font-size="11">38 sample orders</text>
-    <rect x="908" y="446" width="42" height="42" rx="12" fill="#80634f"/>
-    <text x="929" y="472" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">CC</text>
-    <text x="962" y="465" fill="#1f2937" font-size="14" font-weight="700">Cold coffee</text>
-    <text x="962" y="482" fill="#7a7f87" font-size="11">31 sample orders</text>
+    <rect x="908" y="430" width="42" height="42" rx="12" fill="#d48b45"/>
+    <text x="929" y="456" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">MD</text>
+    <text x="962" y="449" fill="#1f2937" font-size="14" font-weight="700">Masala dosa</text>
+    <text x="962" y="466" fill="#7a7f87" font-size="11">42 sample orders</text>
+    <rect x="908" y="494" width="42" height="42" rx="12" fill="#7e9a61"/>
+    <text x="929" y="520" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">VM</text>
+    <text x="962" y="513" fill="#1f2937" font-size="14" font-weight="700">Veg momos</text>
+    <text x="962" y="530" fill="#7a7f87" font-size="11">38 sample orders</text>
+    <rect x="908" y="558" width="42" height="42" rx="12" fill="#80634f"/>
+    <text x="929" y="584" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">CC</text>
+    <text x="962" y="577" fill="#1f2937" font-size="14" font-weight="700">Cold coffee</text>
+    <text x="962" y="594" fill="#7a7f87" font-size="11">31 sample orders</text>
   </g>
 </svg>

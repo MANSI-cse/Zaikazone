@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#334b3e"/>
+      <stop offset="1" stop-color="#65744b"/>
+    </linearGradient>
+    <linearGradient id="dosa" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7ca78"/>
+      <stop offset="1" stop-color="#cf7c37"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="150" rx="20" fill="url(#bg)"/>
+  <circle cx="1040" cy="68" r="98" fill="#fff" opacity=".06"/>
+  <circle cx="1140" cy="145" r="72" fill="#f4bd68" opacity=".14"/>
+  <text x="42" y="45" fill="#e8c98b" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2">FRESH FROM THE KITCHEN</text>
+  <text x="42" y="82" fill="#fffaf0" font-family="Arial, sans-serif" font-size="29" font-weight="700">Good food, ready when you are.</text>
+  <text x="42" y="111" fill="#e3e7da" font-family="Arial, sans-serif" font-size="14">Explore today's popular picks and pre-order with ease.</text>
+  <ellipse cx="978" cy="83" rx="142" ry="49" fill="#f7f0db"/>
+  <ellipse cx="978" cy="80" rx="121" ry="38" fill="#fffdf3"/>
+  <path d="M882 85c14-25 52-34 94-33 42 1 80 11 98 29-28 16-62 24-100 23-40-1-70-7-92-19z" fill="url(#dosa)" stroke="#bd7134" stroke-width="3"/>
+  <path d="M898 83c22-15 49-22 79-23m-67 34c32-17 62-21 102-18m-72 30c28-11 51-13 78-10" fill="none" stroke="#f9dfa1" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <circle cx="1083" cy="68" r="17" fill="#9cab54"/>
+  <circle cx="1121" cy="87" r="16" fill="#dc8152"/>
+  <circle cx="1075" cy="103" r="13" fill="#e2ba59"/>
+</svg>
