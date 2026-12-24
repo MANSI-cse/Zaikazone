@@ -30,7 +30,13 @@ jobs:
         with:
           distribution: temurin
           java-version: "17"
-      - uses: android-actions/setup-android@v3
-      - run: sdkmanager "platforms;android-35" "build-tools;34.0.0"
+      - name: Install Android SDK packages
+        run: |
+          SDKMANAGER="$(find "${ANDROID_SDK_ROOT:-${ANDROID_HOME}}" -path '*/bin/sdkmanager' -type f | sort -V | tail -n 1)"
+          if [ -z "$SDKMANAGER" ]; then
+            SDKMANAGER="$(command -v sdkmanager)"
+          fi
+          yes | "$SDKMANAGER" --licenses >/dev/null
+          "$SDKMANAGER" "platforms;android-35" "build-tools;35.0.0"
       - run: ./gradlew assembleDebug
         working-directory: android
