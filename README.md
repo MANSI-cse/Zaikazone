@@ -6,9 +6,8 @@ and sentiment demos.
 > **Status:** This repository contains a working Android starter with Firebase
 > Phone Authentication and Firestore menu/order flows when configured locally,
 > plus local Python demos and emulator-tested Firestore rules. It is not a
-> production food-ordering system. Firebase, payment, trusted server-side
-> pricing, admin tooling, recommendation serving, and real data are not all
-> implemented.
+> production food-ordering system. Payment processing, production App Check,
+> deployment configuration, and real menu data are not included.
 >
 > **Data notice:** all datasets and review examples in this repository are
 > synthetic. The reported demo metrics are not evidence of real-world accuracy.
@@ -83,9 +82,10 @@ read `foods` from Firestore, keep an in-memory cart, place `orders`, and listen
 for the latest order status. The app requires a local `android/firebase.properties`
 file and is not usable against Firebase until the project/app is configured.
 
-**Does not work or is not included:** real menu/seed data, server-side trusted
-price recalculation, payment processing, admin status management, App Check,
-notification delivery, and production recommendation serving.
+The app uses a trusted callable function to validate availability and calculate
+order totals, shows recommendations generated from the signed-in user's recent
+orders, and exposes status controls only to admin-claim users. Real menu/seed
+data, payment processing, App Check, and notification delivery are not included.
 
 Requires JDK 17 and Android SDK Platform 35. From the repository root:
 
@@ -113,17 +113,18 @@ Then open `http://localhost:4173`.
 
 The debug APK is written to
 `android/app/build/outputs/apk/debug/app-debug.apk`. Open `android/` in
-Android Studio to run the sample app. The menu and cart are local sample data;
-Firebase is not configured in the app.
+Android Studio to run the app. A configured Firebase project and food catalog
+are required for live menu and order data.
 
 ## Firebase status
 
 Firestore rules are in `backend/firebase/firestore.rules`. Signed-in users can
 read the shared food catalog, while profile, order, review, and recommendation
-documents are restricted to their owner. Admin-only catalog writes and
-order-status updates use the `admin` custom claim. Emulator tests pass for
-catalog authentication, cross-user order isolation, valid order creation, and
-admin-only status updates.
+documents are restricted to their owner. The callable `submitOrder` Cloud
+Function creates orders after server-side price and availability checks.
+Admin-only catalog writes and order-status updates use the `admin` custom claim.
+The order-created function stores recommendations based on real Firestore
+order history.
 
 Run them with:
 
@@ -131,10 +132,15 @@ Run them with:
 cd backend/firebase
 npm install
 npm test
+npm run load-test
 ```
 
-A trusted backend that recalculates order totals and checks food availability
-is still needed before real use.
+The load test issues 50 concurrent orders against local emulators and reports
+measured latency for that run (the Functions emulator is one sequential debug
+worker); it is not a production performance claim. See
+[backend/firebase/README.md](backend/firebase/README.md) for deploy and
+admin-claim setup.
+
 
 ## Validation
 

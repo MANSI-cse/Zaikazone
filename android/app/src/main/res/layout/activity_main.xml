@@ -4,8 +4,25 @@
     <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
         android:text="Today’s menu" android:textSize="28sp" />
     <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
-        <LinearLayout android:id="@+id/menuList" android:layout_width="match_parent"
-            android:layout_height="wrap_content" android:orientation="vertical" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <LinearLayout android:id="@+id/menuList" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:orientation="vertical" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Recommended for you" android:textSize="22sp"
+                android:paddingTop="20dp" />
+            <LinearLayout android:id="@+id/recommendationsList"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" />
+            <LinearLayout android:id="@+id/adminPanel" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:orientation="vertical"
+                android:visibility="gone" android:paddingTop="20dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Admin: orders" android:textSize="22sp" />
+                <LinearLayout android:id="@+id/adminOrders" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:orientation="vertical" />
+            </LinearLayout>
+        </LinearLayout>
     </ScrollView>
     <TextView android:id="@+id/total" android:layout_width="wrap_content"
         android:layout_height="wrap_content" android:textSize="20sp" />

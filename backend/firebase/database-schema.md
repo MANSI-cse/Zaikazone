@@ -4,14 +4,17 @@
 |---|---|---|
 | users | auth uid | name, phone |
 | foods | food id | name, category, price (int, rupees), available (bool), description, imageUrl |
-| orders | checkout request id | userId, items (foodId: quantity), total, status, createdAt |
+| orders | checkout request id | userId, items (foodId: quantity), total (server-calculated), status, createdAt |
 | reviews | uid_foodId | userId, foodId, text |
-| recommendations | auth uid | foodIds (list), reason, updatedAt |
+| recommendations | auth uid | foodIds (list, ranked from recent order counts), reason, updatedAt |
 
 Status values: PLACED, PREPARING, READY, COLLECTED, CANCELLED.
 User profiles, orders, reviews, and recommendations are private to their owner;
-the food catalog is shared with signed-in users.
+the food catalog is shared with signed-in users. Admin-claim users can read
+all orders and update only their status. Clients cannot create orders or write
+recommendations; `submitOrder` and the order-created trigger write those
+documents using the Admin SDK.
 
-## Known limitation
-Rules check the shape of an order but cannot reliably total a variable list of items.
-Before real use, a Cloud Function or server must recalculate `total` and check availability.
+Order totals use current available food prices at submission time. The
+recommendation trigger considers up to 100 most recent orders for that user
+and includes only currently available foods.

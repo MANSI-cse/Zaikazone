@@ -16,7 +16,8 @@ not configured.
 
 ## Firebase setup
 
-The app uses Firebase Phone Authentication and Cloud Firestore. Copy
+The app uses Firebase Phone Authentication, Cloud Firestore, and the
+`submitOrder` callable Cloud Function. Copy
 `firebase.properties.example` to `firebase.properties`, then fill in values
 from **Firebase Console → Project settings → Your apps → Android app**:
 
@@ -37,8 +38,8 @@ Manual Firebase Console steps:
 2. Enable Authentication → Sign-in method → Phone. Register test phone numbers
    in the Firebase console if Play Integrity/reCAPTCHA restrictions prevent
    emulator or development testing.
-3. Create a Firestore database. Deploy `backend/firebase/firestore.rules` and
-   `backend/firebase/firestore.indexes.json` with the Firebase CLI.
+3. Create a Firestore database. Deploy the Firebase Functions, rules, and
+   indexes from `backend/firebase` as described in its README.
 4. In Firestore, create `foods/{foodId}` documents with `name` (string),
    `category` (string), `price` (integer rupees), `available` (boolean), and
    optional `description` and `imageUrl`.
@@ -52,7 +53,10 @@ Manual Firebase Console steps:
 The app currently provides:
 - Phone OTP sign-in and sign-out.
 - Live Firestore menu and live latest-order status.
-- In-memory cart and order placement.
+- In-memory cart and server-priced order placement.
+- Order-history recommendations saved to Firestore and displayed in the app.
+- Admin-claim-only order status controls.
 
-It does not provide a trusted server recalculation of order totals,
-admin-status tooling, or production App Check configuration.
+Admin status controls appear only for users with the Firebase Authentication
+custom claim `admin: true`; only a trusted Admin SDK environment should assign
+that claim. Production App Check configuration is not included.

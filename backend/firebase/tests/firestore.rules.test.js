@@ -48,15 +48,22 @@ test("catalog requires authentication", async () => {
   }));
 });
 
-test("orders are private to the owner and valid creates are allowed", async () => {
+test("orders are private to the owner and clients cannot create orders", async () => {
   const alice = env.authenticatedContext("alice", { phone_number: "+15550000001" }).firestore();
-  await assertSucceeds(setDoc(doc(alice, "orders", "a1"), {
-    userId: "alice",
-    items: { dosa: 2 },
-    total: 140,
-    status: "PLACED",
+  await assertFails(setDoc(doc(alice, "orders", "a1"), {
+    userId: "alice", items: { dosa: 2 }, total: 1, status: "PLACED",
     createdAt: serverTimestamp(),
   }));
+
+  await env.withSecurityRulesDisabled(async (ctx) => {
+    await setDoc(doc(ctx.firestore(), "orders", "a1"), {
+      userId: "alice",
+      items: { dosa: 2 },
+      total: 140,
+      status: "PLACED",
+      createdAt: serverTimestamp(),
+    });
+  });
   await assertSucceeds(getDoc(doc(alice, "orders", "a1")));
 
   const bob = env.authenticatedContext("bob", { phone_number: "+15550000002" }).firestore();

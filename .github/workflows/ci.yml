@@ -21,6 +21,8 @@ jobs:
         working-directory: backend/firebase
       - run: npm test
         working-directory: backend/firebase
+      - run: npm run load-test
+        working-directory: backend/firebase
 
   python:
     runs-on: ubuntu-latest
