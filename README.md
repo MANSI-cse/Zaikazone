@@ -1,5 +1,7 @@
 # ZaikaZone
 
+![CI](https://github.com/MANSI-cse/Zaikazone/actions/workflows/ci.yml/badge.svg)
+
 An Android food pre-ordering starter project with small Python recommendation
 and sentiment demos.
 
@@ -141,6 +143,13 @@ worker); it is not a production performance claim. See
 [backend/firebase/README.md](backend/firebase/README.md) for deploy and
 admin-claim setup.
 
+
+## Limitations
+
+- The datasets are synthetic; demo metrics do not represent real-world
+  performance.
+- The Android app is unfinished and requires Firebase configuration; it is not
+  a production-ready ordering app.
 
 ## Validation
 
