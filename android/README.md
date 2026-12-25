@@ -9,10 +9,10 @@ Studio, or build the debug APK from this directory:
 
 Requires JDK 17 and Android SDK Platform 35.
 
-**Status: in progress.** The app is a small Android starter implementation
-with local cart behavior and Firebase integration. Without local Firebase
-configuration, the app opens the sign-in screen and reports that Firebase is
-not configured.
+**Status: unfinished starter app.** The app builds and launches, but requires
+Firebase configuration and deployed backend services for sign-in, menu, and
+order flows. Without local Firebase configuration, the sign-in screen explains
+that Firebase is not configured and disables the OTP actions.
 
 ## Firebase setup
 
@@ -55,8 +55,15 @@ The app currently provides:
 - Live Firestore menu and live latest-order status.
 - In-memory cart and server-priced order placement.
 - Order-history recommendations saved to Firestore and displayed in the app.
+  These are separate from the synthetic Python ML demos; those models are not
+  integrated into the Android app.
 - Admin-claim-only order status controls.
 
 Admin status controls appear only for users with the Firebase Authentication
 custom claim `admin: true`; only a trusted Admin SDK environment should assign
-that claim. Production App Check configuration is not included.
+that claim.
+
+Not implemented or configured for production: payment processing, production
+App Check, notification delivery, real/seed menu data, Firebase deployment,
+and integration of the Python ML demos. Synthetic ML metrics are demonstrations
+only and are not real-world evaluation.

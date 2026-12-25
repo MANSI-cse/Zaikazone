@@ -46,13 +46,26 @@ Both scripts create their output directories as needed. The dataset is
 synthetic; generated metrics describe only this synthetic demo and are not
 real-world measurements.
 
-The current scripts produce, on their synthetic data:
+The current scripts produce these results on synthetic data only:
 
-- Personalized recommendation hit@3: 0.825
-- Most-popular top-3 baseline: 0.450
-- Logistic-regression next-dish accuracy: 0.362
-- Logistic-regression top-3 accuracy: 0.683
-- Most-popular-dish top-3 baseline: 0.396
+| Evaluation | Result |
+| --- | ---: |
+| Personalized recommendation hit@3 | 0.825 |
+| Most-popular recommendation hit@3 baseline | 0.450 |
+| Next-dish logistic regression accuracy | 0.362 |
+| Next-dish logistic regression macro precision / recall / F1 | 0.357 / 0.343 / 0.333 |
+| Next-dish most-popular accuracy baseline | 0.121 |
+| Next-dish most-popular macro precision / recall / F1 baseline | 0.015 / 0.125 / 0.027 |
+| Logistic-regression top-3 accuracy | 0.683 |
+| Most-popular-dish top-3 accuracy baseline | 0.396 |
+
+The next-dish evaluation uses 640 training examples and 240 later-sequence
+test examples from 960 generated orders by 80 synthetic users. Review sentiment
+is a small dictionary-and-negation heuristic demonstrated on eight synthetic
+reviews; it has no labeled holdout set, so no sentiment accuracy is reported.
+None of these figures measures real users, and the Python demos are not
+integrated into the Android app. Android recommendations are separately
+generated from the signed-in user's Firestore order history.
 
 These values are not comparable to real-world accuracy or to the original
 reported figure.

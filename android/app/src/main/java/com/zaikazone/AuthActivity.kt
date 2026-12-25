@@ -20,9 +20,16 @@ class AuthActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_auth)
-        if (!FirebaseInitializer.ensureConfigured(this)) return
+        if (!FirebaseInitializer.ensureConfigured(this)) {
+            findViewById<MaterialButton>(R.id.sendOtp).isEnabled = false
+            findViewById<MaterialButton>(R.id.verifyOtp).isEnabled = false
+            return
+        }
         auth = FirebaseAuth.getInstance()
-        if (auth.currentUser != null) openMain()
+        if (auth.currentUser != null) {
+            openMain()
+            return
+        }
 
         val phone = findViewById<TextInputEditText>(R.id.phoneNumber)
         val code = findViewById<TextInputEditText>(R.id.otpCode)

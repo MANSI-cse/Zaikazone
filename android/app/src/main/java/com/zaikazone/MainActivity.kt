@@ -75,6 +75,12 @@ class MainActivity : AppCompatActivity() {
             .orderBy("createdAt", Query.Direction.DESCENDING)
             .limit(1)
             .addSnapshotListener { snapshot, error ->
+                if (error != null) {
+                    findViewById<TextView>(R.id.orderStatus).text =
+                        "Order status unavailable: ${error.message}"
+                    Toast.makeText(this, "Could not load order status: ${error.message}", Toast.LENGTH_LONG).show()
+                    return@addSnapshotListener
+                }
                 val status = snapshot?.documents?.firstOrNull()?.getString("status")
                 findViewById<TextView>(R.id.orderStatus).text =
                     if (status == null) "No recent order" else "Latest order: $status"
